@@ -1,0 +1,8 @@
+{
+  "name": "mynkmobileapi",
+  "version": "1.0.0",
+  "description": "Custom mobile lookup API by mynk",
+  "main": "api/lookup.js",
+  "type": "module",
+  "license": "MIT"
+}
